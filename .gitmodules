@@ -73,3 +73,6 @@
 [submodule "solidfem"]
 	path = solidfem
 	url = https://github.com/larsbrubaker/solidfem.git
+[submodule "7-minute-workout"]
+	path = 7-minute-workout
+	url = https://github.com/larsbrubaker/7-minute-workout.git

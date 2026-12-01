@@ -212,6 +212,16 @@ A fast disk-usage treemap viewer in the spirit of WinDirStat, QDirStat and Grand
 
 ---
 
+### [7-minute-workout](https://github.com/larsbrubaker/7-minute-workout)
+
+The classic 7-minute workout as a web app for your phone or desktop: twelve exercises in their published order, 30 seconds each with 10 seconds of rest. A voice coach calls each exercise, the halfway mark, side switches and the 3-2-1 countdown; an animated figure demonstrates every move; and a history screen keeps your streaks and a calendar of the days you worked out, stored in your browser. Rendered entirely through [agg-gui](https://github.com/larsbrubaker/agg-gui) and compiled to WebAssembly.
+
+[![7-minute-workout](https://raw.githubusercontent.com/larsbrubaker/7-minute-workout/main/readme_hero.png)](https://larsbrubaker.github.io/7-minute-workout/)
+
+[Live App](https://larsbrubaker.github.io/7-minute-workout/) · [Repository](https://github.com/larsbrubaker/7-minute-workout)
+
+---
+
 ### [ScreenSnap](https://github.com/larsbrubaker/ScreenSnap)
 
 A Greenshot-style screenshot tool for the Mac. Press your own global hotkey and the screen freezes — open menus, tooltips and the mouse pointer included — then drag a marquee to copy the region to the clipboard and/or save it as a PNG. A pixel magnifier, crosshair guides and size readout make selections exact. Lives in the menu bar, rendered through [agg-gui](https://github.com/larsbrubaker/agg-gui). Windows and Linux are on the way.
