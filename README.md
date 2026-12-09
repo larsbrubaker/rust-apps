@@ -222,6 +222,16 @@ The classic 7-minute workout as a web app for your phone or desktop: twelve exer
 
 ---
 
+### [Notewell](https://github.com/larsbrubaker/Notewell)
+
+A tabbed notepad for reading and editing code and Markdown, in the spirit of Notepad++ and the Windows 11 Notepad. It colours 20 languages by file extension, opens Markdown in a rendered view you can type in, as source, or side by side, and keeps a folder sidebar so the rest of the folder is one click away. Files come back byte for byte (encoding, BOM and line endings are kept), and open tabs, unsaved text included, return next time. Rendered through [agg-gui](https://github.com/larsbrubaker/agg-gui). Runs natively on Windows, macOS and Linux; the browser demo opens Notewell's own source code.
+
+[![Notewell demo](https://raw.githubusercontent.com/larsbrubaker/Notewell/main/readme_hero.png)](https://larsbrubaker.github.io/Notewell/)
+
+[Live Demo](https://larsbrubaker.github.io/Notewell/) · [Repository](https://github.com/larsbrubaker/Notewell)
+
+---
+
 ### [ScreenSnap](https://github.com/larsbrubaker/ScreenSnap)
 
 A Greenshot-style screenshot tool for the Mac. Press your own global hotkey and the screen freezes — open menus, tooltips and the mouse pointer included — then drag a marquee to copy the region to the clipboard and/or save it as a PNG. A pixel magnifier, crosshair guides and size readout make selections exact. Lives in the menu bar, rendered through [agg-gui](https://github.com/larsbrubaker/agg-gui). Windows and Linux are on the way.

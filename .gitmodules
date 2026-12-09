@@ -76,3 +76,6 @@
 [submodule "7-minute-workout"]
 	path = 7-minute-workout
 	url = https://github.com/larsbrubaker/7-minute-workout.git
+[submodule "Notewell"]
+	path = Notewell
+	url = https://github.com/larsbrubaker/Notewell.git

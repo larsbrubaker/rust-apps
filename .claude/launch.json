@@ -93,6 +93,19 @@
       ],
       "cwd": "7-minute-workout/web",
       "port": 5196
+    },
+    {
+      "name": "notewell-web",
+      "runtimeExecutable": "bun",
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--port",
+        "5197",
+        "--strictPort"
+      ],
+      "cwd": "Notewell/web",
+      "port": 5197
     }
   ]
 }
