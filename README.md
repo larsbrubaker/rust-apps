@@ -240,6 +240,14 @@ A tabbed notepad for reading and editing code and Markdown, in the spirit of Not
 
 ---
 
+### [Launcher](https://github.com/larsbrubaker/Launcher)
+
+One window for every app here: it lists the rust-apps applications and libraries, installs a native app from its latest GitHub release (or builds it from source when there is no release for your system), keeps it updated, and runs it. Web-only apps and libraries open their live demos. Rendered through [agg-gui](https://github.com/larsbrubaker/agg-gui). Runs natively on Windows, macOS and Linux.
+
+[Repository](https://github.com/larsbrubaker/Launcher)
+
+---
+
 ### [ScreenSnap](https://github.com/larsbrubaker/ScreenSnap)
 
 A Greenshot-style screenshot tool for the Mac. Press your own global hotkey and the screen freezes — open menus, tooltips and the mouse pointer included — then drag a marquee to copy the region to the clipboard and/or save it as a PNG. A pixel magnifier, crosshair guides and size readout make selections exact. Lives in the menu bar, rendered through [agg-gui](https://github.com/larsbrubaker/agg-gui). Windows and Linux are on the way.

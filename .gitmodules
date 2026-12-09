@@ -82,3 +82,6 @@
 [submodule "NativeInstaller"]
 	path = NativeInstaller
 	url = https://github.com/larsbrubaker/NativeInstaller.git
+[submodule "Launcher"]
+	path = Launcher
+	url = https://github.com/larsbrubaker/Launcher.git
