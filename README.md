@@ -142,6 +142,14 @@ Pure Rust port (in progress) of [Whistle](https://huggingface.co/Cactus-Compute/
 
 ---
 
+### [NativeInstaller](https://github.com/larsbrubaker/NativeInstaller)
+
+A pure-Rust Windows installer engine: one setup exe that installs, upgrades and, as its own uninstaller, removes a product, with a three-page wizard or none at all (`/SILENT`, `/VERYSILENT`). Files are packed into the exe as one LZMA2 stream with SHA-256 checks, so a damaged download changes nothing, and swapped in only once every new file is written and verified, so an install is never left half done. The wizard is drawn with [agg-gui](https://github.com/larsbrubaker/agg-gui), and there is no C or assembly anywhere in its dependencies.
+
+[Repository](https://github.com/larsbrubaker/NativeInstaller)
+
+---
+
 ### [Thingi10K](https://github.com/larsbrubaker/Thingi10K)
 
 Searchable 3D model archive browser for the [Thingi10K dataset](https://ten-thousand-models.appspot.com/) — 10,000 Thingiverse models with mesh quality metadata. Built with Rust/WASM.

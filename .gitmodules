@@ -79,3 +79,6 @@
 [submodule "Notewell"]
 	path = Notewell
 	url = https://github.com/larsbrubaker/Notewell.git
+[submodule "NativeInstaller"]
+	path = NativeInstaller
+	url = https://github.com/larsbrubaker/NativeInstaller.git

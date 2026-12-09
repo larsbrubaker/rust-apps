@@ -1,0 +1,13 @@
+# Every crate built anywhere under rust-apps uses the family's local checkouts instead of their
+# crates.io releases, so a change in one library is exercised by every app and library built here
+# before it ships, and a bug shows up everywhere at once. A repo cloned on its own (and its CI) has
+# no such file above it and builds against crates.io as published.
+#
+# agg-rust and tess2-rust are listed too: the local agg-gui reaches them by path, so an app that
+# also depends on them from crates.io would otherwise build two copies of each.
+[patch.crates-io]
+agg-gui = { path = "agg-gui/agg-gui" }
+agg-gui-shell = { path = "agg-gui/agg-gui-shell" }
+agg-gui-wgpu = { path = "agg-gui/agg-gui-wgpu" }
+agg-rust = { path = "agg-rust" }
+tess2-rust = { path = "tess2-rust" }
