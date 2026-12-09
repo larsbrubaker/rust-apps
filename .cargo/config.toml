@@ -11,4 +11,5 @@ agg-gui-shell = { path = "agg-gui/agg-gui-shell" }
 agg-gui-wgpu = { path = "agg-gui/agg-gui-wgpu" }
 agg-rust = { path = "agg-rust" }
 manifold-rust = { path = "manifold-rust" }
+ni-payload = { path = "NativeInstaller/crates/ni-payload" }
 tess2-rust = { path = "tess2-rust" }
