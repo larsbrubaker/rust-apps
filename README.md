@@ -6,6 +6,8 @@ A curated suite of Rust libraries and applications by Lars Brubaker, bundled tog
 
 The stack works from the bottom up: low-level geometry and physics libraries (clipper2-rust, tess2-rust, manifold-rust, box2d-rust, box3d-rust) feed into the AGG-based rendering core (agg-rust + agg-gui), which in turn powers the end-user apps (atomartist, antidote, solitaire, instant-astronomer, Thingi10K). Everything is pure Rust, runs natively on Windows / macOS / Linux, and most of the apps also build to WebAssembly so you can try them in a browser without installing anything.
 
+[**Download the Launcher**](https://github.com/larsbrubaker/Launcher/releases/latest) — one program that installs, updates and runs every app here (Windows, macOS, Linux).
+
 [**Live stats dashboard**](https://larsbrubaker.github.io/rust-apps/) — stars, forks, watchers, open issues, and open PRs for every repo in the suite, refreshed daily via GitHub Pages.
 
 ## Clone with all submodules
@@ -244,7 +246,7 @@ A tabbed notepad for reading and editing code and Markdown, in the spirit of Not
 
 One window for every app here: it lists the rust-apps applications and libraries, installs a native app from its latest GitHub release (or builds it from source when there is no release for your system), keeps it updated, and runs it. Web-only apps and libraries open their live demos. Rendered through [agg-gui](https://github.com/larsbrubaker/agg-gui). Runs natively on Windows, macOS and Linux.
 
-[Repository](https://github.com/larsbrubaker/Launcher)
+[Download](https://github.com/larsbrubaker/Launcher/releases/latest) · [Repository](https://github.com/larsbrubaker/Launcher)
 
 ---
 
