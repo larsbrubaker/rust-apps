@@ -222,13 +222,23 @@ A fast disk-usage treemap viewer in the spirit of WinDirStat, QDirStat and Grand
 
 ---
 
+### [TaskManager](https://github.com/larsbrubaker/TaskManager)
+
+Track processes, CPU, memory and device activity on macOS, Windows and Linux. The desktop app samples your machine in the background. Run with `--demo` to explore the charts with simulated activity.
+
+[![TaskManager summary](https://raw.githubusercontent.com/larsbrubaker/TaskManager/main/docs/summary.png)](https://github.com/larsbrubaker/TaskManager/releases/latest)
+
+[Download](https://github.com/larsbrubaker/TaskManager/releases/latest) · [Repository](https://github.com/larsbrubaker/TaskManager)
+
+---
+
 ### [7-minute-workout](https://github.com/larsbrubaker/7-minute-workout)
 
-The classic 7-minute workout as a web app for your phone or desktop: twelve exercises in their published order, 30 seconds each with 10 seconds of rest. A voice coach calls each exercise, the halfway mark, side switches and the 3-2-1 countdown; an animated figure demonstrates every move; and a history screen keeps your streaks and a calendar of the days you worked out, stored in your browser. Rendered entirely through [agg-gui](https://github.com/larsbrubaker/agg-gui) and compiled to WebAssembly.
+Follow the classic twelve exercises or build a routine of your own. An animated figure demonstrates each move while a coach counts down and calls side changes. Install the desktop app from Rust Apps Launcher to train offline with four recorded coaches. The browser and desktop versions each keep a local history.
 
 [![7-minute-workout](https://raw.githubusercontent.com/larsbrubaker/7-minute-workout/main/readme_hero.png)](https://larsbrubaker.github.io/7-minute-workout/)
 
-[Live App](https://larsbrubaker.github.io/7-minute-workout/) · [Repository](https://github.com/larsbrubaker/7-minute-workout)
+[Download](https://github.com/larsbrubaker/7-minute-workout/releases/latest) · [Live App](https://larsbrubaker.github.io/7-minute-workout/) · [Repository](https://github.com/larsbrubaker/7-minute-workout)
 
 ---
 
