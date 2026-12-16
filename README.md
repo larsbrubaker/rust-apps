@@ -228,7 +228,7 @@ Track processes, CPU, memory and device activity on macOS, Windows and Linux. Th
 
 [![TaskManager summary](https://raw.githubusercontent.com/larsbrubaker/TaskManager/main/docs/summary.png)](https://github.com/larsbrubaker/TaskManager/releases/latest)
 
-[Download](https://github.com/larsbrubaker/TaskManager/releases/latest) · [Repository](https://github.com/larsbrubaker/TaskManager)
+[Download](https://github.com/larsbrubaker/TaskManager/releases/latest) · [Live Demo](https://larsbrubaker.github.io/TaskManager/) · [Repository](https://github.com/larsbrubaker/TaskManager)
 
 ---
 
