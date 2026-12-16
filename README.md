@@ -154,7 +154,7 @@ A pure-Rust Windows installer engine: one setup exe that installs, upgrades and,
 
 ### [Thingi10K](https://github.com/larsbrubaker/Thingi10K)
 
-Searchable 3D model archive browser for the [Thingi10K dataset](https://ten-thousand-models.appspot.com/) — 10,000 Thingiverse models with mesh quality metadata. Built with Rust/WASM.
+Searchable 3D model archive browser for the [Thingi10K dataset](https://ten-thousand-models.appspot.com/) — 10,000 Thingiverse models with mesh quality metadata. The same Rust viewer runs on desktop and GitHub Pages.
 
 [![Thingi10K demo](https://raw.githubusercontent.com/larsbrubaker/Thingi10K/main/docs/screenshot.png)](https://larsbrubaker.github.io/Thingi10K/)
 
