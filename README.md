@@ -184,7 +184,7 @@ Bubble-trap virus puzzle game in Rust — rendered with [agg-gui](https://github
 
 ### [solitaire](https://github.com/larsbrubaker/solitaire)
 
-Four solitaire variants in Rust — Klondike, FreeCell, Spider, and Microsoft-style Classic. Rendered with [agg-gui](https://github.com/larsbrubaker/agg-gui), persisted to the same Supabase backend as antidote. Runs natively (winit + wgpu) and in the browser (WebAssembly).
+Play Klondike, FreeCell, Spider or Mom’s Solitaire from the home screen. Choose **More Games** for Marlin Eller’s collection of 55 games with 67 rule configurations. Desktop and browser versions share the same Rust rules and [agg-gui](https://github.com/larsbrubaker/agg-gui) interface.
 
 [![solitaire demo](https://raw.githubusercontent.com/larsbrubaker/solitaire/main/readme_hero.png)](https://larsbrubaker.github.io/solitaire/)
 
