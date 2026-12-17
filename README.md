@@ -226,7 +226,7 @@ A fast disk-usage treemap viewer in the spirit of WinDirStat, QDirStat and Grand
 
 Track processes, CPU, memory and device activity on macOS, Windows and Linux. The desktop app samples your machine in the background. Run with `--demo` to explore the charts with simulated activity.
 
-[![TaskManager summary](https://raw.githubusercontent.com/larsbrubaker/TaskManager/main/docs/summary.png)](https://github.com/larsbrubaker/TaskManager/releases/latest)
+[![TaskManager demo](https://raw.githubusercontent.com/larsbrubaker/TaskManager/main/docs/summary.png)](https://larsbrubaker.github.io/TaskManager/)
 
 [Download](https://github.com/larsbrubaker/TaskManager/releases/latest) · [Live Demo](https://larsbrubaker.github.io/TaskManager/) · [Repository](https://github.com/larsbrubaker/TaskManager)
 
