@@ -48,9 +48,11 @@ Complete, pure Rust port of the [Clipper2 C++ library](https://github.com/AngusJ
 
 ---
 
-### [box2d-rust](https://github.com/larsbrubaker/box2d-rust)
+### [Box2D Studio and box2d-rust](https://github.com/larsbrubaker/box2d-rust)
 
-Pure Rust port (in progress) of [Box2D v3](https://github.com/erincatto/box2d) by Erin Catto — the 2D physics engine, ported module by module with exact behavioral matching, including its cross-platform deterministic math. Full `b2World_Step` simulation is running; interactive wasm demos mirror the upstream samples app.
+Explore 155 samples in 16 categories with a Rust port of Erin Catto’s [Box2D v3](https://github.com/erincatto/box2d). Box2D Studio uses the same agg-gui application on the desktop and in the browser. Drag bodies, inspect contacts and step through a simulation. See [sample coverage](https://github.com/larsbrubaker/box2d-rust/tree/main/demo/native) for differences from upstream.
+
+Run locally with `cargo run --release --manifest-path box2d-rust/demo/native/Cargo.toml`.
 
 [![box2d-rust demo](https://raw.githubusercontent.com/larsbrubaker/box2d-rust/main/readme_hero.jpg)](https://larsbrubaker.github.io/box2d-rust/)
 
