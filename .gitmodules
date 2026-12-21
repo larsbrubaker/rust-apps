@@ -30,7 +30,7 @@
 	url = https://github.com/larsbrubaker/atomartist.git
 [submodule "GFG"]
 	path = GFG
-	url = https://github.com/larsbrubaker/GFG.git
+	url = https://github.com/larsbrubaker/GreatFriendsGames.git
 [submodule "instant-astronomer"]
 	path = instant-astronomer
 	url = https://github.com/larsbrubaker/instant-astronomer.git
