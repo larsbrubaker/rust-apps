@@ -85,3 +85,6 @@
 [submodule "Launcher"]
 	path = Launcher
 	url = https://github.com/larsbrubaker/Launcher.git
+[submodule "tinybvh-rust"]
+	path = tinybvh-rust
+	url = https://github.com/larsbrubaker/tinybvh-rust.git

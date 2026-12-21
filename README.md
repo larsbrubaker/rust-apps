@@ -4,7 +4,7 @@
 
 A curated suite of Rust libraries and applications by Lars Brubaker, bundled together as Git submodules so you can clone, build, and update them in one shot.
 
-The stack works from the bottom up: low-level geometry and physics libraries (clipper2-rust, tess2-rust, manifold-rust, box2d-rust, box3d-rust) feed into the AGG-based rendering core (agg-rust + agg-gui), which in turn powers the end-user apps (atomartist, antidote, solitaire, instant-astronomer, Thingi10K). Everything is pure Rust, runs natively on Windows / macOS / Linux, and most of the apps also build to WebAssembly so you can try them in a browser without installing anything.
+The stack works from the bottom up: low-level geometry and physics libraries (clipper2-rust, tess2-rust, manifold-rust, tinybvh-rust, box2d-rust, box3d-rust) feed into the AGG-based rendering core (agg-rust + agg-gui), which in turn powers the end-user apps (atomartist, antidote, solitaire, instant-astronomer, Thingi10K). Everything is pure Rust, runs natively on Windows / macOS / Linux, and most of the apps also build to WebAssembly so you can try them in a browser without installing anything.
 
 [**Download the Launcher**](https://github.com/larsbrubaker/Launcher/releases/latest) — one program that installs, updates and runs every app here (Windows, macOS, Linux).
 
@@ -107,6 +107,16 @@ Pure Rust port of the [Manifold](https://github.com/elalish/manifold) 3D geometr
 [![manifold-rust demo](https://raw.githubusercontent.com/larsbrubaker/manifold-rust/main/README_HERO.png)](https://larsbrubaker.github.io/manifold-rust/)
 
 [Live Demo](https://larsbrubaker.github.io/manifold-rust/) · [Repository](https://github.com/larsbrubaker/manifold-rust)
+
+---
+
+### [tinybvh-rust](https://github.com/larsbrubaker/tinybvh-rust)
+
+A safe, pure Rust port of [TinyBVH](https://github.com/jbikker/tinybvh) in progress. Trace rays through Thingi10K meshes, inspect the bounding boxes each ray visits, and explore traversal depth and cost.
+
+[![tinybvh-rust ray explorer](https://raw.githubusercontent.com/larsbrubaker/tinybvh-rust/main/README_HERO.png)](https://larsbrubaker.github.io/tinybvh-rust/)
+
+[Live Demo](https://larsbrubaker.github.io/tinybvh-rust/) · [Repository](https://github.com/larsbrubaker/tinybvh-rust)
 
 ---
 
