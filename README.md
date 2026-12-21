@@ -112,11 +112,11 @@ Pure Rust port of the [Manifold](https://github.com/elalish/manifold) 3D geometr
 
 ### [tinybvh-rust](https://github.com/larsbrubaker/tinybvh-rust)
 
-A safe, pure Rust port of [TinyBVH](https://github.com/jbikker/tinybvh) in progress. Trace rays through Thingi10K meshes, inspect the bounding boxes each ray visits, and explore traversal depth and cost.
+A safe, pure Rust port of [TinyBVH](https://github.com/jbikker/tinybvh) in progress. Pin a ray on a Thingi10K mesh, switch builders and compare the bounding boxes visited. Explore single and double precision, instancing, collisions and WebGPU traversal.
 
 [![tinybvh-rust ray explorer](https://raw.githubusercontent.com/larsbrubaker/tinybvh-rust/main/README_HERO.png)](https://larsbrubaker.github.io/tinybvh-rust/)
 
-[Live Demo](https://larsbrubaker.github.io/tinybvh-rust/) · [Repository](https://github.com/larsbrubaker/tinybvh-rust)
+[Live Demo](https://larsbrubaker.github.io/tinybvh-rust/) · [Repository](https://github.com/larsbrubaker/tinybvh-rust) · [Rust vs. C++ benchmarks](https://github.com/larsbrubaker/tinybvh-rust#native-performance)
 
 ---
 
