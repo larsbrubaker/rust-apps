@@ -112,7 +112,7 @@ Pure Rust port of the [Manifold](https://github.com/elalish/manifold) 3D geometr
 
 ### [tinybvh-rust](https://github.com/larsbrubaker/tinybvh-rust)
 
-A safe, pure Rust port of [TinyBVH](https://github.com/jbikker/tinybvh) in progress. Pin a ray on a Thingi10K mesh, switch builders and compare the bounding boxes visited. Explore single and double precision, instancing, collisions and WebGPU traversal. Try the progressive path tracer on 1.7 million triangles in Sponza or trace a car made of 44,692 voxels.
+A safe, pure Rust port of [TinyBVH](https://github.com/jbikker/tinybvh) in progress. Pin a ray on a Thingi10K mesh and compare axis-aligned and rotated bounding boxes as you switch builders. The Sponza X-ray shows how many leaves each ray tests. Explore single and double precision, instancing, collisions and WebGPU traversal. Try the progressive path tracer on 1.7 million triangles in Sponza or trace a car made of 44,692 voxels.
 
 [![tinybvh-rust ray explorer](https://raw.githubusercontent.com/larsbrubaker/tinybvh-rust/main/README_HERO.png)](https://larsbrubaker.github.io/tinybvh-rust/)
 
