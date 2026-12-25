@@ -88,3 +88,6 @@
 [submodule "tinybvh-rust"]
 	path = tinybvh-rust
 	url = https://github.com/larsbrubaker/tinybvh-rust.git
+[submodule "Cellwell"]
+	path = Cellwell
+	url = https://github.com/larsbrubaker/Cellwell.git
