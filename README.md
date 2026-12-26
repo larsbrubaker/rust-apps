@@ -4,7 +4,7 @@
 
 A curated suite of Rust libraries and applications by Lars Brubaker, bundled together as Git submodules so you can clone, build, and update them in one shot.
 
-The stack works from the bottom up: low-level geometry and physics libraries (clipper2-rust, tess2-rust, manifold-rust, tinybvh-rust, box2d-rust, box3d-rust) feed into the AGG-based rendering core (agg-rust + agg-gui), which in turn powers the end-user apps (atomartist, antidote, solitaire, instant-astronomer, Thingi10K). Everything is pure Rust, runs natively on Windows / macOS / Linux, and most of the apps also build to WebAssembly so you can try them in a browser without installing anything.
+The stack works from the bottom up: low-level geometry and physics libraries (clipper2-rust, tess2-rust, manifold-rust, tinybvh-rust, box2d-rust, box3d-rust) feed into the AGG-based rendering core (agg-rust + agg-gui), which in turn powers the end-user apps (atomartist, antidote, solitaire, marbles, instant-astronomer, Thingi10K). Everything is pure Rust, runs natively on Windows / macOS / Linux, and most of the apps also build to WebAssembly so you can try them in a browser without installing anything.
 
 [**Download the Launcher**](https://github.com/larsbrubaker/Launcher/releases/latest) — one program that installs, updates and runs every app here (Windows, macOS, Linux).
 
@@ -225,6 +225,16 @@ Critter Stack — a physics stacking game: build the tallest tower of forest cri
 [![Critters demo](https://raw.githubusercontent.com/larsbrubaker/Critters/main/hero_readme.png)](https://larsbrubaker.github.io/Critters/)
 
 [Live Demo](https://larsbrubaker.github.io/Critters/) · [Repository](https://github.com/larsbrubaker/Critters)
+
+---
+
+### [Marbles](https://github.com/larsbrubaker/marbles)
+
+Roll a glass marble down a toy-box course of maple and brass, inspired by Marble Madness. Tilt, drag a stick or swipe to spin; brake to wind up a burst. The first course is playable. Physics is [box3d-rust](https://github.com/larsbrubaker/box3d-rust), stepped the same way every time, and an AI client can play it through its own MCP server.
+
+[![Six glass marbles on a wooden course](https://raw.githubusercontent.com/larsbrubaker/marbles/main/readme_hero.jpg)](https://gf.games/play/marbles/)
+
+[Play it](https://gf.games/play/marbles/) · [Repository](https://github.com/larsbrubaker/marbles)
 
 ---
 
