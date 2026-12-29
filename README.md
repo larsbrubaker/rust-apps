@@ -230,7 +230,7 @@ Critter Stack — a physics stacking game: build the tallest tower of forest cri
 
 ### [Marbles](https://github.com/larsbrubaker/marbles)
 
-Roll a glass marble down a toy-box course of maple and brass, inspired by Marble Madness. Tilt, drag a stick or swipe to spin; brake to wind up a burst. The first course is playable. Physics is [box3d-rust](https://github.com/larsbrubaker/box3d-rust), stepped the same way every time, and an AI client can play it through its own MCP server.
+Roll a glass marble down a toy-box course of maple and brass, inspired by Marble Madness. Six races, forty-eight long levels, Knockout and team games, alone or with friends: tilt, drag a stick or swipe, on a phone, a desktop, or a big screen with phones as the controllers. Physics is [box3d-rust](https://github.com/larsbrubaker/box3d-rust), stepped the same way every time, and an AI client can play it through its own MCP server.
 
 [![Six glass marbles on a wooden course](https://raw.githubusercontent.com/larsbrubaker/marbles/main/readme_hero.jpg)](https://gf.games/play/marbles/)
 
