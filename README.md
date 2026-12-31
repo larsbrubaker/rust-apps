@@ -284,13 +284,13 @@ A drum machine, synth and song maker for the Akai MPD26 pad controller, also pla
 
 [![FunkFoundry demo](https://raw.githubusercontent.com/larsbrubaker/FunkFoundry/main/readme_hero.png)](https://larsbrubaker.github.io/FunkFoundry/)
 
-[Live Demo](https://larsbrubaker.github.io/FunkFoundry/) · [Repository](https://github.com/larsbrubaker/FunkFoundry)
+[Live Demo](https://larsbrubaker.github.io/FunkFoundry/) · [Download](https://github.com/larsbrubaker/FunkFoundry/releases/latest) · [Repository](https://github.com/larsbrubaker/FunkFoundry)
 
 ---
 
 ### [Launcher](https://github.com/larsbrubaker/Launcher)
 
-One window for every app here: it lists the rust-apps applications and libraries, installs a native app from its latest GitHub release (or builds it from source when there is no release for your system), keeps it updated, and runs it. Web-only apps and libraries open their live demos. Rendered through [agg-gui](https://github.com/larsbrubaker/agg-gui). Runs natively on Windows, macOS and Linux.
+One window for every app here: it lists the rust-apps applications and libraries, installs a native app from its latest GitHub release, keeps it updated, and runs it. Web-only apps and libraries open their live demos. Rendered through [agg-gui](https://github.com/larsbrubaker/agg-gui). Runs natively on Windows, macOS and Linux.
 
 [Download](https://github.com/larsbrubaker/Launcher/releases/latest) · [Repository](https://github.com/larsbrubaker/Launcher)
 
