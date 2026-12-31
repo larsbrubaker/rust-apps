@@ -288,11 +288,11 @@ A drum machine, synth and song maker for the Akai MPD26 pad controller, also pla
 
 ---
 
-### [Dogear](https://github.com/larsbrubaker/Dogear)
+### [Dog Ear](https://github.com/larsbrubaker/Dogear)
 
-A podcast and audiobook player that opens on what you are listening to, with no recommendations or charts. Search podcasts and free LibriVox audiobooks, paste a feed, or add your own files. It keeps your place in everything, a speed for each show and a queue you build yourself, and has a sleep timer and a [car view](https://larsbrubaker.github.io/Dogear/?car) with large controls. This copy keeps your library in your browser; on [Great Friends Games](https://greatfriendsgames.com/dogear) it is saved to your account and follows you between devices. Rendered through [agg-gui](https://github.com/larsbrubaker/agg-gui).
+A podcast and audiobook player that opens on what you are listening to, with no recommendations or charts. Search podcasts and free LibriVox audiobooks, paste a feed, or add your own files. It keeps your place in everything, a speed for each show and a queue you build yourself, reads *The Count of Monte Cristo* aloud on your own device in a choice of voices, and has a sleep timer and a [car view](https://larsbrubaker.github.io/Dogear/?car) with large controls. This copy keeps your library in your browser; on [Great Friends Games](https://greatfriendsgames.com/dogear) it is saved to your account and follows you between devices. Rendered through [agg-gui](https://github.com/larsbrubaker/agg-gui).
 
-[![Dogear](https://raw.githubusercontent.com/larsbrubaker/Dogear/main/readme_hero.png)](https://larsbrubaker.github.io/Dogear/)
+[![Dog Ear](https://raw.githubusercontent.com/larsbrubaker/Dogear/main/readme_hero.png)](https://larsbrubaker.github.io/Dogear/)
 
 [Live App](https://larsbrubaker.github.io/Dogear/) · [Repository](https://github.com/larsbrubaker/Dogear)
 
