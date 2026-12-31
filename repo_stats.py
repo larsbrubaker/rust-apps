@@ -160,11 +160,20 @@ def fetch_stats(repos: list[dict]) -> list[dict]:
         sys.stderr.write("GraphQL errors (some repos unavailable to this token):\n")
         for e in payload["errors"]:
             sys.stderr.write(f"  - {e.get('type', '?')}: {e.get('message', '')}\n")
+    # NOT_FOUND is what GitHub answers for a private repo this token can't see (or
+    # one that is gone). It is only logged: the public page shouldn't name it.
+    not_found = {
+        e["path"][0] for e in payload.get("errors") or []
+        if e.get("type") == "NOT_FOUND" and e.get("path")
+    }
     data = payload.get("data") or {}
     rows: list[dict] = []
     for i, r in enumerate(repos):
         node = data.get(f"r{i}")
         if not node:
+            if f"r{i}" in not_found:
+                print(f"Skipping {r['owner']}/{r['name']}: private or not found", file=sys.stderr)
+                continue
             rows.append({**r, "missing": True})
             continue
         lang = node.get("primaryLanguage") or {}
