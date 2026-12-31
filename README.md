@@ -234,7 +234,7 @@ Roll a glass marble down a toy-box course of maple and brass, inspired by Marble
 
 [![Six glass marbles on a wooden course](https://raw.githubusercontent.com/larsbrubaker/marbles/main/readme_hero.jpg)](https://gf.games/play/marbles/)
 
-[Play it](https://gf.games/play/marbles/) · [Repository](https://github.com/larsbrubaker/marbles)
+[Play it](https://gf.games/play/marbles/) · [Download](https://github.com/larsbrubaker/marbles/releases/latest) · [Repository](https://github.com/larsbrubaker/marbles)
 
 ---
 
