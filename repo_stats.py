@@ -29,9 +29,9 @@ REPO_ROOT = Path(__file__).resolve().parent
 # A submodule named in none of them is listed under OTHER_GROUP, and the build log says so.
 GROUPS: list[tuple[str, set[str]]] = [
     ("Apps", {
-        "7-minute-workout", "atomartist", "cellwell", "colmap-rust", "funkfoundry", "hdtreemap",
-        "instant-astronomer", "keyinsight", "launcher", "notewell", "screensnap", "taskmanager",
-        "thingi10k",
+        "7-minute-workout", "atomartist", "cellwell", "colmap-rust", "dogear", "funkfoundry",
+        "hdtreemap", "instant-astronomer", "keyinsight", "launcher", "notewell", "screensnap",
+        "taskmanager", "thingi10k",
     }),
     ("Games", {"antidote", "astrorock", "critters", "marbles", "solitaire"}),
     ("Libraries", {

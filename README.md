@@ -288,6 +288,16 @@ A drum machine, synth and song maker for the Akai MPD26 pad controller, also pla
 
 ---
 
+### [Dogear](https://github.com/larsbrubaker/Dogear)
+
+A podcast and audiobook player that opens on what you are listening to, with no recommendations or charts. Search podcasts and free LibriVox audiobooks, paste a feed, or add your own files. It keeps your place in everything, a speed for each show and a queue you build yourself, and has a sleep timer and a [car view](https://larsbrubaker.github.io/Dogear/?car) with large controls. An early prototype that keeps your library in your browser. Rendered through [agg-gui](https://github.com/larsbrubaker/agg-gui).
+
+[![Dogear](https://raw.githubusercontent.com/larsbrubaker/Dogear/main/readme_hero.png)](https://larsbrubaker.github.io/Dogear/)
+
+[Live App](https://larsbrubaker.github.io/Dogear/) · [Repository](https://github.com/larsbrubaker/Dogear)
+
+---
+
 ### [Launcher](https://github.com/larsbrubaker/Launcher)
 
 One window for every app here: it lists the rust-apps applications and libraries, installs a native app from its latest GitHub release, keeps it updated, and runs it. Web-only apps and libraries open their live demos. Rendered through [agg-gui](https://github.com/larsbrubaker/agg-gui). Runs natively on Windows, macOS and Linux.

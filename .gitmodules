@@ -94,3 +94,6 @@
 [submodule "FunkFoundry"]
 	path = FunkFoundry
 	url = https://github.com/larsbrubaker/FunkFoundry.git
+[submodule "Dogear"]
+	path = Dogear
+	url = https://github.com/larsbrubaker/Dogear.git
