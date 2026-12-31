@@ -106,6 +106,12 @@
       ],
       "cwd": "Notewell/web",
       "port": 5197
+    },
+    {
+      "name": "funk-foundry-web",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "5198", "--directory", "FunkFoundry/web"],
+      "port": 5198
     }
   ]
 }

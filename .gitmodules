@@ -91,3 +91,6 @@
 [submodule "Cellwell"]
 	path = Cellwell
 	url = https://github.com/larsbrubaker/Cellwell.git
+[submodule "FunkFoundry"]
+	path = FunkFoundry
+	url = https://github.com/larsbrubaker/FunkFoundry.git
