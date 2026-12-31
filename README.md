@@ -280,7 +280,7 @@ A tabbed notepad for reading and editing code and Markdown, in the spirit of Not
 
 ### [FunkFoundry](https://github.com/larsbrubaker/FunkFoundry)
 
-A drum machine, synth and song maker for the Akai MPD26 pad controller, also played with the mouse or the computer's keys. The screen shows every pad, knob and fader as you move it. Record loops into clips, edit their notes, string them into a song and export it as WAV or MP3; every sound is synthesized. Rendered through [agg-gui](https://github.com/larsbrubaker/agg-gui). Runs natively on Windows, macOS and Linux, and in the browser, where Chrome, Edge and Firefox can hear the MPD26 too.
+A drum machine, synth and song maker for the Akai MPD26 pad controller, also played with the mouse or the computer's keys. The screen shows every pad, knob and fader as you move it. Record loops into clips, edit their notes, string them into a song and export it as WAV or MP3. The kits are synthesized, and any pad can play a sound of your own. Rendered through [agg-gui](https://github.com/larsbrubaker/agg-gui). Runs natively on Windows, macOS and Linux, and in the browser, where Chrome, Edge and Firefox can hear the MPD26 too.
 
 [![FunkFoundry demo](https://raw.githubusercontent.com/larsbrubaker/FunkFoundry/main/readme_hero.png)](https://larsbrubaker.github.io/FunkFoundry/)
 
