@@ -25,6 +25,32 @@ from urllib.parse import quote
 
 REPO_ROOT = Path(__file__).resolve().parent
 
+# The page's sections, in order: heading, then the lower-case names of the GitHub repos in it.
+# A submodule named in none of them is listed under OTHER_GROUP, and the build log says so.
+GROUPS: list[tuple[str, set[str]]] = [
+    ("Apps", {
+        "7-minute-workout", "atomartist", "cellwell", "colmap-rust", "funkfoundry", "hdtreemap",
+        "instant-astronomer", "keyinsight", "launcher", "notewell", "screensnap", "taskmanager",
+        "thingi10k",
+    }),
+    ("Games", {"antidote", "astrorock", "critters", "marbles", "solitaire"}),
+    ("Libraries", {
+        "agg-gui", "agg-rust", "box2d-rust", "box3d-rust", "clipper2-rust", "manifold-rust",
+        "nativeinstaller", "solidfem", "solidmesh", "tess2-rust", "tinybvh-rust", "verovio-rust",
+        "whistle-rust",
+    }),
+]
+OTHER_GROUP = "Other"
+
+
+def group_of(repo: dict) -> str:
+    """The section a repo is listed in; "" for the parent, which stands above them all."""
+    if repo.get("is_parent"):
+        return ""
+    name = repo["name"].lower()
+    return next((g for g, names in GROUPS if name in names), OTHER_GROUP)
+
+
 # Hosts/paths that indicate a shields-style badge, not a real hero image.
 BADGE_PATTERNS = [
     re.compile(p, re.I) for p in (
@@ -317,10 +343,11 @@ def render_html(rows: list[dict], generated_at: datetime) -> str:
     visible = [r for r in rows if not r.get("missing")]
     totals = {k: sum(r[k] for r in visible) for k, _, _ in METRICS}
 
-    # Sort: parent repo first, then by stars desc
-    visible.sort(key=lambda r: (not r.get("is_parent"), -r["stars"]))
+    # Within a group: by stars, and by name where they are equal (most apps have none).
+    # The page's script sorts the same way.
+    visible.sort(key=lambda r: (-r["stars"], r["label"].lower()))
 
-    rows_html_parts = []
+    rows_by_group: dict[str, list[str]] = {}
     for r in visible:
         archived_class = " archived" if r["isArchived"] else ""
         parent_badge = '<span class="badge parent">parent</span>' if r.get("is_parent") else ""
@@ -351,7 +378,7 @@ def render_html(rows: list[dict], generated_at: datetime) -> str:
                 f'referrerpolicy="no-referrer" />'
                 f'</a>'
             )
-        rows_html_parts.append(f"""
+        rows_by_group.setdefault(group_of(r), []).append(f"""
         <tr class="repo{archived_class}">
           <td class="name-cell" data-sort="{esc(name_sort)}">
             <div class="name-row">
@@ -369,6 +396,24 @@ def render_html(rows: list[dict], generated_at: datetime) -> str:
           {metric_cells}
           <td class="num pushed" data-sort="{pushed_epoch}" title="{esc(pushed_iso)}">{esc(pushed_human)}</td>
         </tr>""")
+
+    # One <tbody> per group; the parent's has no heading.
+    bodies = []
+    jump_links = []
+    for group in ["", *(g for g, _ in GROUPS), OTHER_GROUP]:
+        group_rows = rows_by_group.get(group)
+        if not group_rows:
+            continue
+        heading = ""
+        if group:
+            anchor = group.lower()
+            count = f'<span class="group-count">{len(group_rows)}</span>'
+            heading = (
+                f'<tr class="group" id="{anchor}"><th colspan="{len(METRICS) + 2}" '
+                f'scope="rowgroup">{esc(group)} {count}</th></tr>'
+            )
+            jump_links.append(f'<a href="#{anchor}">{esc(group)} {count}</a>')
+        bodies.append(f"<tbody>{heading}{''.join(group_rows)}</tbody>")
 
     missing_html = ""
     missing = [r for r in rows if r.get("missing")]
@@ -514,8 +559,20 @@ def render_html(rows: list[dict], generated_at: datetime) -> str:
     border-bottom: 1px solid var(--border);
     vertical-align: top;
   }}
-  tbody tr:last-child td {{ border-bottom: none; }}
-  tbody tr:hover {{ background: var(--row-hover); }}
+  tbody:last-child tr:last-child td {{ border-bottom: none; }}
+  tr.group th {{
+    text-align: left; font-size: 18px; font-weight: 700; letter-spacing: -0.01em;
+    padding: 28px 16px 10px; border-bottom: 1px solid var(--border);
+    scroll-margin-top: 8px;
+  }}
+  .group-count {{ color: var(--muted); font-size: 13px; font-weight: 500; margin-left: 4px; }}
+  .jump {{ display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }}
+  .jump a {{
+    padding: 6px 14px; border: 1px solid var(--border); border-radius: 999px;
+    background: var(--panel); color: var(--text); font-size: 14px; text-decoration: none;
+  }}
+  .jump a:hover {{ border-color: var(--accent); }}
+  tbody tr.repo:hover {{ background: var(--row-hover); }}
   tr.archived td {{ opacity: 0.65; }}
   .name-cell {{ min-width: 320px; }}
   .name-row {{ display: flex; align-items: flex-start; gap: 14px; }}
@@ -579,6 +636,8 @@ def render_html(rows: list[dict], generated_at: datetime) -> str:
     {summary_cards}
   </section>
 
+  <nav class="jump" aria-label="Groups">{''.join(jump_links)}</nav>
+
   <section class="panel">
     <div class="table-scroll">
     <table id="repos">
@@ -593,9 +652,7 @@ def render_html(rows: list[dict], generated_at: datetime) -> str:
           <th class="num" data-key="pushed">Pushed <span class="sort-ind"></span></th>
         </tr>
       </thead>
-      <tbody>
-        {''.join(rows_html_parts)}
-      </tbody>
+      {''.join(bodies)}
     </table>
     </div>
   </section>
@@ -611,21 +668,23 @@ def render_html(rows: list[dict], generated_at: datetime) -> str:
   (function() {{
     const table = document.getElementById('repos');
     if (!table) return;
-    const tbody = table.tBodies[0];
     const headers = table.tHead.rows[0].cells;
     const cards = document.querySelectorAll('.card[data-key]');
     let activeCol = 1, activeDir = -1; // start sorted by stars desc
 
     function sortBy(col, dir) {{
-      const rows = Array.from(tbody.rows);
-      rows.sort((a, b) => {{
+      const byName = (a, b) => a.cells[0].dataset.sort.localeCompare(b.cells[0].dataset.sort);
+      const compare = (a, b) => {{
         const av = a.cells[col].dataset.sort ?? a.cells[col].textContent.trim();
         const bv = b.cells[col].dataset.sort ?? b.cells[col].textContent.trim();
         const an = parseFloat(av), bn = parseFloat(bv);
-        if (!isNaN(an) && !isNaN(bn)) return (an - bn) * dir;
+        if (!isNaN(an) && !isNaN(bn)) return (an - bn) * dir || byName(a, b);
         return av.localeCompare(bv) * dir;
-      }});
-      rows.forEach(r => tbody.appendChild(r));
+      }};
+      // Each group is sorted on its own, under its heading.
+      for (const tbody of table.tBodies) {{
+        Array.from(tbody.querySelectorAll('tr.repo')).sort(compare).forEach(r => tbody.appendChild(r));
+      }}
       for (let i = 0; i < headers.length; i++) {{
         const ind = headers[i].querySelector('.sort-ind');
         if (ind) ind.textContent = (i === col) ? (dir === 1 ? '\\u25B2' : '\\u25BC') : '';
@@ -686,6 +745,9 @@ def main(argv: list[str]) -> int:
         rows = [r for r in rows if not r.get("isPrivate")]
 
     for r in rows:
+        r["group"] = group_of(r)
+        if r["group"] == OTHER_GROUP:
+            print(f"{r['name']} is in no group: add it to GROUPS in repo_stats.py", file=sys.stderr)
         if r.get("missing"):
             continue
         repo_dir = root if r.get("is_parent") else root / r["label"]
